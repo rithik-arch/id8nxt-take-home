@@ -1,0 +1,10 @@
+*
+!package.json
+!package-lock.json
+!index.html
+!service-usage.json
+!client/
+!client/**
+!server/
+!server/**
+server/**/*.test.js

@@ -1,0 +1,6 @@
+name: id8nxt-usage
+services:
+  dashboard:
+    build: .
+    ports:
+      - "127.0.0.1:${DASHBOARD_PORT:-3000}:3000"
